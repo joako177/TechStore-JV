@@ -1,0 +1,260 @@
+Hola chicos acá se explica  paso a paso la codificación del programa, espero que se entienda claramente,
+
+:-)
+
+1. Crear el arreglo principal
+let solicitudes = [];
+¿Qué estamos haciendo acá?
+
+Mira, en esta línea estamos creando una variable llamada solicitudes.
+
+Esta variable va a servir para guardar todas las solicitudes que ingresen los usuarios.
+
+Por ahora está vacía porque todavía nadie ha registrado nada.
+
+Piensa en este arreglo como una lista donde iremos guardando cada solicitud que llegue al sistema.
+
+2. Crear la función principal
+function registrarSolicitud(){
+¿Qué significa esto?
+
+Acá estamos creando una función.
+
+Una función es un bloque de código que realiza una tarea específica.
+
+En este caso, cada vez que el usuario haga clic en el botón Registrar Solicitud, se ejecutará todo el código que está dentro de esta función.
+
+3. Capturar el nombre
+let nombre =
+document.getElementById("nombre").value;
+¿Qué está pasando aquí?
+
+Lo primero que necesitamos es obtener los datos que escribió el usuario.
+
+Con:
+
+document.getElementById("nombre")
+
+buscamos el campo cuyo id es "nombre".
+
+Y con:
+
+.value
+
+obtenemos el texto que el usuario escribió.
+
+Por ejemplo, si el usuario escribió:
+
+Juan Pérez
+
+la variable nombre quedará con ese valor.
+
+4. Capturar el correo
+let correo =
+document.getElementById("correo").value;
+¿Qué hace esta línea?
+
+Exactamente lo mismo que la anterior, pero ahora obtenemos el correo electrónico que ingresó el usuario.
+
+Por ejemplo:
+
+juan@gmail.com
+
+quedará almacenado en la variable correo.
+
+5. Capturar el área
+let area =
+document.getElementById("area").value;
+¿Para qué sirve?
+
+Acá obtenemos el área o departamento que ingresó el usuario.
+
+Por ejemplo:
+
+Finanzas
+
+Ese dato queda guardado en la variable area.
+
+6. Capturar el tipo de solicitud
+let tipo =
+document.getElementById("tipo").value;
+¿Qué estamos obteniendo?
+
+Estamos leyendo la opción que el usuario seleccionó en la lista desplegable.
+
+Por ejemplo, si eligió:
+
+Hardware
+
+la variable tipo tendrá ese valor.
+
+7. Capturar la descripción
+let descripcion =
+document.getElementById("descripcion").value;
+¿Qué hacemos acá?
+
+Obtenemos el detalle del problema o requerimiento que escribió el usuario.
+
+Por ejemplo:
+
+La impresora no imprime documentos.
+8. Validar campos vacíos
+if(
+    nombre === "" ||
+    correo === "" ||
+    area === "" ||
+    tipo === "" ||
+    descripcion === ""
+)
+Ojo con esta parte porque es importante.
+
+Antes de guardar la información, tenemos que revisar que el usuario haya completado todos los campos.
+
+El operador:
+
+||
+
+significa O.
+
+Entonces estamos preguntando:
+
+¿El nombre está vacío?
+¿O el correo está vacío?
+¿O el área está vacía?
+¿O el tipo está vacío?
+¿O la descripción está vacía?
+
+Si cualquiera de esas condiciones se cumple, significa que falta información.
+
+9. Mostrar mensaje de error
+document.getElementById("mensaje").innerHTML =
+"Debe completar todos los campos";
+¿Qué ocurre acá?
+
+Le mostramos un mensaje al usuario indicando que todavía faltan datos por completar.
+
+De esta forma evitamos guardar registros incompletos.
+
+10. Detener la ejecución
+return;
+¿Para qué sirve?
+
+Cuando detectamos un error, no tiene sentido seguir ejecutando el resto del programa.
+
+Por eso usamos return.
+
+Es como decirle al navegador:
+
+"Hasta aquí llegamos, no sigas ejecutando más instrucciones."
+
+11. Validar el correo
+if(!correo.includes("@")){
+¿Qué estamos revisando?
+
+Que el correo tenga una arroba (@).
+
+La función:
+
+includes()
+
+permite verificar si un texto contiene otro texto.
+
+Por ejemplo:
+
+correo.includes("@")
+
+retornará true si encuentra la arroba.
+
+Y el símbolo:
+
+!
+
+significa "NO".
+
+Entonces esta condición se puede leer como:
+
+"Si el correo NO contiene una arroba."
+
+12. Mostrar error de correo
+document.getElementById("mensaje").innerHTML =
+"Correo inválido";
+¿Qué pasa aquí?
+
+Si el correo está mal escrito, le avisamos al usuario para que lo corrija antes de continuar.
+
+13. Crear el objeto solicitud
+let solicitud = {
+¿Qué es un objeto?
+
+Un objeto permite agrupar varios datos relacionados.
+
+Piensa en él como una ficha que contiene toda la información de una solicitud.
+
+14. Guardar los datos en el objeto
+nombre:nombre,
+correo:correo,
+area:area,
+tipo:tipo,
+descripcion:descripcion
+¿Qué estamos haciendo?
+
+Estamos guardando todos los datos capturados dentro del objeto.
+
+Al final tendremos algo parecido a esto:(en formato Json)
+
+{
+   nombre:"Juan",
+   correo:"juan@gmail.com",
+   area:"TI",
+   tipo:"Hardware",
+   descripcion:"La impresora no funciona"
+}
+15. Guardar la solicitud
+solicitudes.push(solicitud);
+Atención a esta línea.
+
+La función push() agrega un elemento al final de un arreglo.
+
+Por lo tanto, estamos guardando la nueva solicitud dentro del arreglo solicitudes.
+
+Es decir, ya quedó registrada en memoria.
+
+16. Mostrar mensaje de éxito
+document.getElementById("mensaje").innerHTML =
+"Solicitud registrada correctamente";
+¿Qué le estamos diciendo al usuario?
+
+Que todo salió bien y que la solicitud fue registrada correctamente.
+
+17. Actualizar la tabla
+mostrarSolicitudes();
+¿Por qué hacemos esto?
+
+Porque acabamos de registrar una nueva solicitud.
+
+Entonces necesitamos actualizar la tabla para que aparezca inmediatamente en pantalla.
+
+18. Limpiar el formulario
+limpiarFormulario();
+¿Qué buscamos con esto?
+
+Dejar todos los campos vacíos para que el usuario pueda ingresar una nueva solicitud sin tener que borrar los datos manualmente.
+
+para finalizar este es el resumen del proceso
+
+te puedes dar cuenta, que el flujo del programa es bastante simple:
+
+El usuario completa el formulario.
+Presiona el botón Registrar.
+El sistema obtiene todos los datos.
+Verifica que no falte información.
+Revisa que el correo tenga un formato básico válido.
+Crea un objeto con los datos.
+Guarda la solicitud en el arreglo.
+Actualiza la tabla.
+Muestra un mensaje de confirmación.
+Limpia el formulario.
+
+
+
+---fin---

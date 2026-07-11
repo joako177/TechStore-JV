@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Notebook Gamer ASUS ROG Strix G16",
+    "precio": 1299990,
+    "imagen": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=500&q=80",
+    "valoracion": 5,
+    "categoria": "Notebook"
+  },
+  {
+    "id": 2,
+    "nombre": "iPhone 15 Pro Max 256GB",
+    "precio": 1219990,
+    "imagen": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&q=80",
+    "valoracion": 4,
+    "categoria": "Smartphone"
+  },
+  {
+    "id": 3,
+    "nombre": "Monitor LG UltraGear 27\" 165Hz QHD",
+    "precio": 349990,
+    "imagen": "https://images.unsplash.com/photo-1527443224154-c4a3942d4aff?w=500&q=80",
+    "valoracion": 5,
+    "categoria": "Monitor"
+  },
+  {
+    "id": 4,
+    "nombre": "Mouse Gamer Logitech G502 HERO",
+    "precio": 49990,
+    "imagen": "https://images.unsplash.com/photo-1527814050087-37938154796f?w=500&q=80",
+    "valoracion": 4,
+    "categoria": "Mouse"
+  },
+  {
+    "id": 5,
+    "nombre": "Teclado Mecánico Razer BlackWidow",
+    "precio": 109990,
+    "imagen": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=500&q=80",
+    "valoracion": 5,
+    "categoria": "Teclado"
+  },
+  {
+    "id": 6,
+    "nombre": "Audífonos HyperX Cloud II",
+    "precio": 79990,
+    "imagen": "https://images.unsplash.com/photo-1599669817239-c96030999120?w=500&q=80",
+    "valoracion": 5,
+    "categoria": "Audífonos"
+  },
+  {
+    "id": 7,
+    "nombre": "SSD NVMe Samsung 980 PRO 1TB",
+    "precio": 129990,
+    "imagen": "https://images.unsplash.com/photo-1628629399464-90924be6eb42?w=500&q=80",
+    "valoracion": 5,
+    "categoria": "Almacenamiento"
+  },
+  {
+    "id": 8,
+    "nombre": "Memoria RAM Corsair Vengeance 16GB",
+    "precio": 59990,
+    "imagen": "https://images.unsplash.com/photo-1541029071515-848039a89c91?w=500&q=80",
+    "valoracion": 4,
+    "categoria": "Componentes"
+  }
+]
